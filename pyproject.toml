@@ -1,0 +1,18 @@
+[tool.poetry]
+name = "py-svg-mask-img"
+version = "0.1.0"
+description = ""
+authors = ["kirin <kirin.chen1001@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+pillow = "^12.0.0"
+cairosvg = "^2.8.2"
+svglib = "^1.6.0"
+reportlab = "^4.4.4"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
